@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Aruzhan 👋
 
-<!--
-**Sddney/Sddney** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at Hong Kong Metropolitan University (class of 2029).
+I build games and web apps, and curious to work with data sets. 
 
-Here are some ideas to get you started:
+## What I work with
+- **Languages:** Python, C#, JavaScript
+- **Game dev:** Unity, Pygame
+- **Web:** React, Node.js, Tailwind CSS
+- **Tools:** Git, Linux, SQLite, Figma
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Highlights
+- Presented my Trails program (by SeeVerse Studio) game project at GameDev Fest 2025 (Astana)
+- 2nd Prize, Huawei ICT Competition 2025–2026, Hong Kong SAR Final
+
+## Contact
+[Email](mailto:aruzanberikkizi60@gmail.com) · [itch.io](https://sddney.itch.io/)
