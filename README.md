@@ -1,7 +1,7 @@
 # Hi, I'm Aruzhan 👋
 
 Computer Science student at Hong Kong Metropolitan University (class of 2029).
-I build games and web apps, and curious to work with data sets. 
+I build games and web apps.
 
 ## What I work with
 - **Languages:** Python, C#, JavaScript
