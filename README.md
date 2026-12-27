@@ -1,4 +1,4 @@
-# Hi, I'm Aruzhan 👋
+# Hi, I'm Aruzhan 
 
 Computer Science student at Hong Kong Metropolitan University (class of 2029).
 I build games and web apps.
